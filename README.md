@@ -6,7 +6,7 @@
 
   </a>
 <br>
-<img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/ssstik.io_@priceaholic_1791750020879.gif" width="300"> <img align="center" 
+<img align="center" src="https://i.pinimg.com/736x/5a/0c/e9/5a0ce98de8ed692b98556b311c15eda5.jpg" width="300"> <img align="center" 
 <br>
 
 <div id="text" align="center">
