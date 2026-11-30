@@ -13,7 +13,7 @@
 <sub><a href="https://aphonic.straw.page/">ii</a></sub>
 <sup><a href="https://rentry.co/aphonic">➂</a></sup>
 <sub><a href="https://colormytree.me/2026/01KBFWHZSJQBCFH3PZ7386X96Y">tree</a></sub>ㅤ𝓅lㅤ/ㅤeηg⠀<img src="https://cdn.discordapp.com/emojis/1206817656213209149.webp?size=28&quality=lossless" width="20"/</a><br>
-ι ᴅont shιp αny chαrαct𝑒rs <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a>ㅤ𝕔o𝒹ㅤ&ㅤrd̶r<img src="https://64.media.tumblr.com/24efa2dfe0dd9741846f7c9d57661ba1/9cc72b2811858193-6f/s2048x3072/5336103f15e15b65dcc8100b0ca6951bcccd1132.pnj" width="100"/</a>
+ι ᴅont shιp αny chαrαct𝑒rs <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a>ㅤ𝕔o𝒹ㅤ&ㅤrd̶r<img src="https://64.media.tumblr.com/24efa2dfe0dd9741846f7c9d57661ba1/9cc72b2811858193-6f/s2048x3072/5336103f15e15b65dcc8100b0ca6951bcccd1132.pnj" width="80"/</a>
     </td>
 </table>
 <p align = "center">
