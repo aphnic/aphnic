@@ -1,6 +1,6 @@
 <table align="center">
   <tr>
-    <td width="200" valign="top">
+    <td width="150" valign="top">
       <p align = "center">
         <img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/Untitled51_20261130172145.png" width="150"> <img align="center"
     </td>
