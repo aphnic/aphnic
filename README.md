@@ -1,16 +1,20 @@
-<table align="center"> <tr> <td width="320">
-
+<table align="center">
+  <tr>
+    <td width="200" valign="top">
+      <p align = "center">
+        <img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/Untitled51_20261130172145.png" width="150"> <img align="center"
+    </td>
+    <td width="200" valign="top">
+      <p align = "justify">
+ᥥ <img src="https://cdn.discordapp.com/emojis/1126302064151113830.webp?size=28&quality=lossless" width="20"/</a> ݂𓈒 ゛ʜe◞ 𝓉ዞe𝓎  ׅ𓈈 ꒱
+♪ ݄ ⏤  𝒫𓈒݂ηy nɑ͟ო𝑒ㅤ𓎐ּ 
+𝓃a𑜀𝑒เess 𓏼<img src="https://cdn.discordapp.com/emojis/953336810279424070.webp?size=28&quality=lossless" width="20"/</a>ㅤ<i>c+h ok!</i>
+<a href="https://soap.atabook.org/">①</a>
+<sub><a href="https://aphonic.straw.page/">ii</a></sub>
+<sup><a href="https://rentry.co/aphonic">➂</a></sup>
+<sub><a href="https://colormytree.me/2026/01KBFWHZSJQBCFH3PZ7386X96Y">tree</a></sub>ㅤ𝓅l/eηgㅤ<img src="https://cdn.discordapp.com/emojis/1206817656213209149.webp?size=28&quality=lossless" width="20"/</a>
+ι ᴅont shιp αny chαrαct𝑒rs, <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a> b𝑒wαr𝑒.
+    </td>
+</table>
 <p align = "center">
-<img src="https://komarev.com/ghpvc/?username=soasp&color=grey&style=plastic&label=♡"/></br>
-<i>c+h always</i>
-
-  </a>
-<br>
-<img align="center" src="https://i.pinimg.com/736x/5a/0c/e9/5a0ce98de8ed692b98556b311c15eda5.jpg" width="300"> <img align="center" 
-<br>
-hi ill rmk soon ok pl/eng active once in a lightyear pls ignore that also my followers/views mean nothing i just been chronically online for half a year i dont even sit w anyone on this game be my friend pls ADD ME ANYWHERE im serious
-<div id="text" align="center">
-
-[<i>新book](https://soap.atabook.org/) ‎‎‎‎ ‎‎‎‎‎‎‎‎ ‎‎‎ ‎‎‎‎‎ ‎‎‎ ‎‎ ‎‎‎‎ ‎‎‎‎  ‎‎‎‎ ‎‎‎‎  ‎‎‎‎ ‎‎‎‎‎‎‎‎ ‎‎‎‎‎‎[strawpage](https://aphonic.straw.page/)‎ ‎‎‎‎ ‎‎‎‎ ‎‎‎‎‎‎‎‎ ‎‎‎‎‎‎‎‎ ‎‎‎ ‎‎ ‎ ‎‎‎ ‎‎‎‎ ‎‎‎‎ ‎‎‎‎‎‎‎‎ ‎‎‎ ‎‎‎‎‎ ‎‎‎‎‎‎‎‎‎‎‎‎‎‎[rentry](https://rentry.co/aphonic)</i>
-
-
+  <img src="https://i.pinimg.com/736x/ba/aa/1f/baaa1f77101343b6c0b06b543f12b341.jpg" height="435"/</a>
