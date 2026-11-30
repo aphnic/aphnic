@@ -20,4 +20,4 @@
     </td>
 </table>
 <p align = "center">
-  <img src="https://i.pinimg.com/736x/ba/aa/1f/baaa1f77101343b6c0b06b543f12b341.jpg" height="430"/</a>
+  <img src="https://i.pinimg.com/736x/ba/aa/1f/baaa1f77101343b6c0b06b543f12b341.jpg" width="350"/</a>
