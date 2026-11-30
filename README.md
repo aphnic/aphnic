@@ -7,7 +7,7 @@
     <td width="200" valign="top">
       <p align = "justify">
 ᥥ <img src="https://cdn.discordapp.com/emojis/1126302064151113830.webp?size=28&quality=lossless" width="20"/</a> ݂𓈒 ゛ʜe◞ 𝓉ዞe𝓎  ׅ𓈈 ꒱
-♪ ݄ ⏤  𝒫𓈒݂ηy nɑ͟ო𝑒ㅤ𓎐ּ <br>
+♪ ݄ ⏤  𝒫𓈒݂ηy nɑ͟ო𝑒ㅤ𓎐ּ 
 𝓃a𑜀𝑒เess 𓏼<img src="https://cdn.discordapp.com/emojis/953336810279424070.webp?size=28&quality=lossless" width="20"/</a>ㅤ<i>c+h ok!</i><br>
 <a href="https://soap.atabook.org/">①</a>
 <sub><a href="https://aphonic.straw.page/">ii</a></sub>
