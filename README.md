@@ -14,7 +14,7 @@
 <sub><a href="https://aphonic.straw.page/">ii</a></sub>
 <sup><a href="https://rentry.co/aphonic">➂</a></sup>
 <sub><a href="https://colormytree.me/2026/01KBFWHZSJQBCFH3PZ7386X96Y">tree</a></sub>ㅤ𝓅lㅤ/ㅤeηg⠀<img src="https://cdn.discordapp.com/emojis/1206817656213209149.webp?size=28&quality=lossless" width="20"/</a><br>
-ι ᴅont shιp αny chαrαct𝑒rs <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a>ㅤ𝕔o𝒹 & rd̶rㅤ𑣲𝄞⠀𝚋𑜀f!
+ι ᴅont shιp αny chαrαct𝑒rs. <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a>ㅤ𝕔o𝒹 & rd̶rㅤ𑣲𝄞⠀𝚋𑜀f!
     </td>
 </table>
 <p align = "center">
