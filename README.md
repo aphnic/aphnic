@@ -2,7 +2,7 @@
   <tr>
     <td width="200" valign="top">
       <p align = "center">
-        <br><img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/Untitled51_20261130172145.png" width="150"> <img align="center"
+        <img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/Untitled51_20261130172145.png" width="150"> <img align="center"
     </td>
     <td width="200" valign="top">
       <p align = "justify">
