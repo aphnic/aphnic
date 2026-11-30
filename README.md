@@ -3,6 +3,8 @@
     <td width="180" valign="top">
       <p align = "center">
         <img align="center" src="https://file.garden/Z1SZxHBTpxsvkwdR/Untitled51_20261130172145.png" width="200"> <img align="center"
+          <p align = "center">
+  <img src="https://komarev.com/ghpvc/?username=soasp&color=grey&style=plastic&label=♡"/>
     </td>
     <td width="200" valign="top">
       <p align = "justify">
