@@ -20,3 +20,10 @@
 <img src="https://cdn.discordapp.com/emojis/1121919656458997811.webp?size=28&quality=lossless" width="20"/</a>ㅤ𝕔o𝒹 & rd̶rㅤ𑣲𝄞⠀𝚋𑜀f!
     </td>
 </table>
+<div align="center"> 
+<details>
+  <summary>ㅤ</summary>
+  #whodis<br/>
+  <img src="https://file.garden/Z1SZxHBTpxsvkwdR/khgkgkh.png" width="500"/> <br/>
+  <img src="https://file.garden/Z1SZxHBTpxsvkwdR/gsgsg.png" width="500"/> <br/>
+  <img src="https://file.garden/Z1SZxHBTpxsvkwdR/gdsgdsgdsg.png" width="500"/>
